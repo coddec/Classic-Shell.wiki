@@ -12,7 +12,7 @@ Original Page: http://www.classicshell.net/
 
 **BasCom** - German translation
 
-**CGpingu** - German translation
+**[CGpingu](http://www.christian-gresshoener.de/)** - German translation
 
 **largo** - French translation
 
@@ -20,7 +20,7 @@ Original Page: http://www.classicshell.net/
 
 **W. Jordan (Zuo Weiming)** - Simplified Chinese translation
 
-**Zsolt Brechler** - Hungarian translation
+**[Zsolt Brechler](http://lostprophet.hu/)** - Hungarian translation
 
 **Javier Ballesteros** - Spanish translation
 
