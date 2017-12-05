@@ -6,7 +6,7 @@ Original Page: http://www.classicshell.net/
 
 **JohnEdwa** - custom skins and feature requests
 
-**Loginvovchyk **- Russian translation, documentation and installer
+**Loginvovchyk** - Russian translation, documentation and installer
 
 **Andreas Roth** - German translation
 
