@@ -1,5 +1,5 @@
 # Original Link: http://www.classicshell.net/history/
-# All credits goes to Ivo Beltchev
+# Credits/Contents belongs to Ivo Beltchev
 
 ## Version 4.3.1 general release (August, 2017):
 
