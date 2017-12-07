@@ -1,4 +1,5 @@
-# Original Page: http://www.classicshell.net/
+# Original Link: http://www.classicshell.net/history/
+# Credits/Contents belongs to Ivo Beltchev
 
 **Gaurav Kale** - testing, feature requests and user experience consultant
 
