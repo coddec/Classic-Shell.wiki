@@ -1,3 +1,7 @@
 # Welcome to the Classic Shell wiki!
 
-## Refer to original FAQ page: http://www.classicshell.net/faq/
+## Original Home page: http://www.classicshell.net
+
+## Mirrored Home Page: https://coddec.github.io/Classic-Shell
+
+## Mirrored FAQ Page: https://coddec.github.io/Classic-Shell/www.classicshell.net/faq
